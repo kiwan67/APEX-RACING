@@ -1,0 +1,225 @@
+Relatório de desenvolvimento — Apex Racing Remastered
+1. Identificação do projeto
+Nome do projeto: Apex Racing Remastered
+Categoria: Jogo de corrida arcade
+Plataforma: Navegador web
+Tecnologias utilizadas: HTML, CSS, JavaScript e Phaser 3
+Ferramentas de desenvolvimento: Visual Studio Code, OpenAI Codex, Git e GitHub.
+
+Criador original: aboelnaga
+
+Repositório original:
+https://github.com/aboelnaga/apex-racing
+
+Repositório do projeto modificado:
+https://github.com/kiwan67/APEX-RACING
+2. Objetivo do projeto
+O projeto teve como objetivo modificar e aprimorar um jogo de corrida de código aberto, proporcionando uma experiência mais competitiva, moderna, interativa e visualmente agradável.
+
+Durante o desenvolvimento, foram trabalhadas melhorias na jogabilidade, inteligência artificial, interface, personalização dos veículos, geração de circuitos, ambientação, desempenho e compatibilidade com navegadores.
+3. Modificações funcionais
+3.1. Física dos veículos
+O sistema de movimentação dos veículos foi aprimorado para proporcionar uma condução mais agradável e responsiva.
+- Aceleração progressiva.
+- Melhor controle de frenagem.
+- Direção sensível à velocidade.
+- Maior estabilidade durante as curvas.
+- Aprimoramento das colisões entre veículos.
+- Penalização de velocidade ao sair do asfalto.
+- Balanceamento dos atributos individuais dos carros.
+- Aprimoramento das plataformas de impulso de velocidade.
+Essas alterações tiveram como objetivo melhorar a sensação de controle e tornar a condução menos artificial.
+3.2. Inteligência artificial dos adversários
+A inteligência artificial foi modificada para tornar as corridas mais desafiadoras.
+- Aprimoramento da identificação de curvas.
+- Maior capacidade de ultrapassagem.
+- Aumento do campo de visão dos adversários.
+- Redução de frenagens desnecessárias.
+- Comportamento mais agressivo e competitivo.
+- Diferentes personalidades de pilotos.
+- Sistema de seleção de dificuldade.
+- Melhor recuperação após colisões e saídas de pista.
+- Ampliação da quantidade de adversários.
+O objetivo foi evitar que as corridas fossem excessivamente fáceis e previsíveis.
+3.3. Sistema de vácuo aerodinâmico
+Foi desenvolvido um sistema de vácuo, também conhecido como slipstream.
+
+Ao permanecer atrás de outro veículo, o jogador pode receber um bônus temporário de aceleração e velocidade. Os adversários também podem utilizar essa mecânica.
+
+Essa funcionalidade adiciona estratégia às ultrapassagens e aumenta a competitividade das corridas.
+4. Novas funcionalidades
+4.1. Sistema de garagem
+Foi criada uma garagem que permite selecionar diferentes veículos antes de iniciar uma corrida.
+Apex GT
+
+Equilíbrio entre atributos
+
+Vortex RS
+
+Velocidade máxima
+
+Falcon R
+
+Controle e estabilidade
+
+Titan X
+
+Aceleração
+
+Phantom XR
+
+Modelo adicional
+
+Inferno GT
+
+Modelo adicional
+
+Glacier R
+
+Modelo adicional
+
+Venom S
+
+Modelo adicional
+
+
+A quantidade de veículos disponíveis foi ampliada para oito modelos, com diferentes características visuais e propostas de desempenho.
+
+Os principais atributos apresentados na garagem são velocidade máxima, aceleração, frenagem e controle.
+4.2. Personalização das corridas
+Foi desenvolvido um menu de configuração que permite personalizar a experiência antes de iniciar uma partida.
+Configuração	Finalidade
+Dificuldade	Alterar o desafio dos adversários
+Número de voltas	Definir a duração da corrida
+Adversários	Personalizar a quantidade de competidores
+Veículo	Escolher o carro utilizado
+Comprimento do circuito	Selecionar pistas de diferentes extensões
+Estilo do circuito	Variar o formato e as características da pista
+Ambiente	Alterar o cenário
+Clima	Modificar as condições da corrida
+
+4.3. Geração procedural de circuitos
+O sistema de geração de pistas foi expandido para oferecer maior variedade de circuitos.
+
+Foram trabalhadas opções de pistas curtas, médias e longas, além de diferentes estilos de traçado, com curvas técnicas, retas extensas e circuitos mistos.
+
+Essa funcionalidade aumenta a variedade das partidas e reduz a repetitividade do jogo.
+4.4. Sistema de clima
+Foi adicionado um sistema de condições climáticas, permitindo modificar a ambientação antes do início da corrida.
+
+As condições climáticas contribuem para a diversidade visual e para a imersão do jogador.
+4.5. Armazenamento de preferências
+Foi trabalhado o armazenamento local de configurações utilizando o localStorage do navegador, permitindo preservar preferências do jogador entre sessões.
+5. Modificações visuais
+5.1. Reformulação da interface
+A interface foi reformulada utilizando uma identidade visual inspirada em jogos modernos de automobilismo arcade.
+
+As principais alterações foram:
+- Novo menu principal.
+- Menu de configuração de corrida.
+- Interface de seleção de veículos.
+- Menu de pausa.
+- Tela de resultados.
+- Contagem regressiva antes da largada.
+- Padronização de cores, botões e elementos gráficos.
+- Adaptação da interface para diferentes resoluções.
+5.2. Nova HUD
+A interface de informações durante as corridas foi aprimorada.
+
+Foram trabalhados os seguintes indicadores:
+- Velocímetro digital.
+- Posição atual na corrida.
+- Contador de voltas.
+- Tempo de corrida.
+- Melhor volta.
+- Minimapa do circuito.
+- Indicador de vácuo aerodinâmico.
+- Notificações de eventos da corrida.
+O objetivo foi facilitar a visualização das informações sem prejudicar a concentração do jogador.
+5.3. Reformulação dos veículos
+Os modelos visuais dos carros foram aprimorados, oferecendo maior variedade e identidade individual.
+
+Foram trabalhados detalhes de carroceria, pneus, aerofólios, faróis, sombras, reflexos e diferentes pinturas.
+5.4. Aprimoramento dos circuitos
+Os cenários receberam melhorias para reduzir a aparência simplificada do jogo original.
+
+Foram trabalhados elementos como texturas de asfalto, vegetação, zebras, marcações de pista, barreiras, arquibancadas, áreas de escape e objetos decorativos.
+5.5. Vegetação e obstáculos
+A vegetação foi expandida, utilizando como inspiração circuitos automobilísticos cercados por florestas, como Nürburgring, na Alemanha.
+
+Além da função estética, determinadas árvores passaram a possuir colisões, dificultando a utilização de atalhos fora do circuito.
+5.6. Iluminação e efeitos visuais
+Foram desenvolvidas melhorias relacionadas à iluminação e aos efeitos gráficos, incluindo sombras dos veículos, sombras da vegetação, reflexos, partículas de poeira, marcas de pneus e efeitos de velocidade.
+
+Esses elementos contribuem para uma apresentação mais dinâmica e imersiva.
+5.7. Câmera dinâmica
+Foi trabalhado um sistema de câmera dinâmica que modifica o enquadramento de acordo com a velocidade do veículo.
+
+Em velocidades maiores, a câmera pode ampliar o campo de visão, permitindo que o jogador visualize uma área maior do circuito.
+
+Também foram trabalhados efeitos de impacto e sensação de velocidade.
+6. Aprimoramento sonoro
+O sistema de áudio foi reformulado com o objetivo de substituir os sons sintetizados e simplificados por uma ambientação sonora mais próxima de veículos esportivos.
+
+O desenvolvimento contemplou a preparação de uma estrutura para sons de motores, aceleração, frenagem, colisões, superfícies, impulsos de velocidade e condições ambientais.
+
+A estrutura também permite a inclusão manual de gravações sonoras.
+7. Otimização de desempenho
+Considerando a necessidade de executar o jogo em computadores com diferentes capacidades de processamento, foram trabalhadas melhorias de desempenho.
+Otimização	Benefício esperado
+Configurações de qualidade gráfica	Melhor desempenho em computadores mais fracos
+Controle de partículas	Redução do processamento gráfico
+Renderização de objetos visíveis	Menor quantidade de elementos processados
+Otimização da inteligência artificial	Redução da carga sobre o processador
+Controle da resolução	Melhor equilíbrio entre qualidade e desempenho
+Monitoramento de FPS	Identificação de problemas de desempenho
+Otimização dos cenários	Maior estabilidade durante as corridas
+
+8. Compatibilidade e publicação web
+Durante a publicação, foram identificados problemas relacionados ao carregamento de imagens e à apresentação do jogo fora do ambiente de desenvolvimento.
+
+Para solucionar esses problemas, foram realizadas as seguintes intervenções:
+- Revisão dos caminhos dos arquivos.
+- Verificação da integridade das imagens.
+- Incorporação de 24 sprites de veículos diretamente ao HTML.
+- Incorporação de 13 imagens de cenário e objetos.
+- Inclusão local da biblioteca Phaser.
+- Correção da estrutura dos arquivos para publicação.
+- Criação de um novo repositório público no GitHub.
+- Preparação do projeto para hospedagem pelo GitHub Pages.
+Essas alterações buscaram reduzir problemas de carregamento e melhorar a compatibilidade da versão publicada.
+9. Atendimento aos requisitos do trabalho
+O projeto contempla as categorias de modificações solicitadas na atividade acadêmica.
+Requisito	Modificação realizada
+Modificação funcional 1	Aprimoramento da física dos veículos
+Modificação funcional 2	Aprimoramento da inteligência artificial
+Modificação visual 1	Reformulação dos menus e da HUD
+Modificação visual 2	Aprimoramento dos veículos e cenários
+Nova funcionalidade	Sistema de garagem
+Funcionalidades adicionais	Vácuo, clima e personalização dos circuitos
+Versionamento	Git e GitHub
+Publicação web	Preparação para GitHub Pages
+
+10. Comparação entre as versões
+Característica	Versão original	Versão modificada
+Física	Condução mais simples	Condução aprimorada
+Inteligência artificial	Comportamento básico	Adversários mais competitivos
+Veículos	Seleção mais limitada	Oito modelos disponíveis
+Interface	Interface original	Interface reformulada
+Circuitos	Geração procedural original	Geração com opções de personalização
+Vegetação	Cenários mais simples	Vegetação ampliada e obstáculos
+Câmera	Enquadramento convencional	Câmera dinâmica
+Personalização	Mais limitada	Garagem e configurações de corrida
+Áudio	Sons originais	Estrutura sonora reformulada
+Desempenho	Configurações originais	Recursos adicionais de otimização
+
+11. Conclusão
+O desenvolvimento do Apex Racing Remastered possibilitou a aplicação prática de conhecimentos de programação, desenvolvimento web, design de interfaces, inteligência artificial, lógica de jogos, otimização e versionamento de código.
+
+As modificações realizadas buscaram transformar o projeto original em um jogo mais completo, competitivo, personalizável e visualmente elaborado, mantendo sua proposta de corrida arcade.
+
+A utilização do Visual Studio Code, do Codex e do GitHub contribuiu para a organização das etapas de desenvolvimento, implementação de funcionalidades e preparação do projeto para disponibilização na internet.
+
+O resultado representa uma evolução significativa em relação à proposta original, ultrapassando os requisitos mínimos de modificações funcionais, visuais e de implementação de novas funcionalidades solicitados na atividade.
+
+Observação: elaborei o relatório com base no nosso histórico de desenvolvimento. A mecânica de drift e o sistema de poderes coletáveis não foram incluídos como funcionalidades concluídas, pois foram descartados ou adiados
